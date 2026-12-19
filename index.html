@@ -1,33 +1,69 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tic-Tac-Toe</title>
+    <meta name="theme-color" content="#080e1d">
+    <title>Tic-Tac-Toe | Arcade Game</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+
     <div class="msg-container hide">
-        <p id="msg">Winner</p>
-        <button id="new-btn">New game</button>
+        <div class="result-card">
+            <div class="trophy">🏆</div>
+            <p class="result-label">GAME OVER</p>
+            <p id="msg">Winner</p>
+            <button id="new-btn">Play Again ↻</button>
+        </div>
     </div>
-<main>
-   <h1>Tic-Tac-Toe</h1> 
-<div class="container">
-    <div class="game">
-        <button class="box"></button>
-        <button class="box"></button>
-        <button class="box"></button>
-        <button class="box"></button>
-        <button class="box"></button>
-        <button class="box"></button>
-        <button class="box"></button>
-        <button class="box"></button>
-        <button class="box"></button>
-    </div>
-</div>
-<button id="reset-btn">Reset Game</button>
-</main>   
-   <script src="script.js"></script>
+
+    <main>
+        <header>
+            <h1>⚡ TIC-TAC-TOE ⚡</h1>
+            <p class="subtitle">THE ULTIMATE BATTLE OF X AND O</p>
+        </header>
+
+        <section class="game-info">
+            <div class="player active" id="player-o">
+                <span class="symbol">O</span>
+                <span>PLAYER O</span>
+            </div>
+
+            <div class="vs">VS</div>
+
+            <div class="player" id="player-x">
+                <span class="symbol">X</span>
+                <span>PLAYER X</span>
+            </div>
+        </section>
+
+        <div class="turn-indicator">
+            <p id="turn-msg">Player O's Turn</p>
+        </div>
+
+        <div class="container">
+            <div class="game">
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+            </div>
+        </div>
+
+        <button id="reset-btn">↻ Reset Game</button>
+
+        <footer>
+            <p>Made with ❤️ & JavaScript</p>
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
 </body>
 </html>
